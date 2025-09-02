@@ -1,0 +1,2 @@
+module exercicioComposicao_2 {
+}
